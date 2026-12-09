@@ -1,0 +1,7 @@
+target/
+.env
+*.class
+*.log
+.vscode/
+.idea/
+*.csv
